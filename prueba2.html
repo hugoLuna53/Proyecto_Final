@@ -5,6 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Solo Futbol</title>
   <script src="Script.js" defer></script>
+  <script src="comparador.js" defer></script>
+  <script src="config.js" defer></script>
 </head>
 <body>
   <h1>Solo Futbol</h1>
@@ -16,6 +18,7 @@
     <option value="FL1">Ligue 1</option>
     <option value="BL1">Bundesliga</option>
     <option value="SA">Serie A</option>
+    <option value="DED">Eredivisie</option>
   </select>
 
   <select id="anio"></select>
@@ -33,16 +36,18 @@
 
 
   </table>
+  <button id="primera">Ir a la primera jornada</button>
   <button id="anterior">Anterior</button>
   <button id="siguiente">Siguiente</button>
   <button id="actual">Jornada actual</button>
- 
+  <button id="ultima">Ir a la última jornada</button>
+
   <div id="comparador" style="display: none; margin-top: 30px; max-width: 500px;">
     <h2>Comparar equipos</h2>
     <select id="equipoA"></select>
     --VS--
     <select id="equipoB"></select>
-    <button onclick="comparar()">Comparar</button>
+    <button id="comparar">Comparar</button>
 
     <div id="comparacion"></div>
   </div>

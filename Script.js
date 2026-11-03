@@ -1,5 +1,3 @@
-
-var TOKEN ="e8d1f0ac3c85432284f9d06a1eec339e";   
 var ANIO_ACTUAL = 2026;    
 var PRIMER_ANIO = 2023;   
 
@@ -10,11 +8,16 @@ var ultimaJornada = 1;
 var esTemporadaActual = false;
 var respuesta;
 var jornadaHtml;
+
 var celdaPartidos = document.getElementById("partidos");
 var btnBuscar = document.getElementById("buscar");
 var btnAnterior = document.getElementById("anterior");
 var btnSiguiente = document.getElementById("siguiente");
 var btnActual = document.getElementById("actual");
+var btnCompara = document.getElementById("comparar");
+var btnPrimera = document.getElementById("primera");
+var btnUltimo = document.getElementById("ultima");
+
 
 window.onload = iniciar;
 
@@ -24,6 +27,9 @@ function iniciar(){
   btnAnterior.addEventListener('click',anterior,false);
   btnSiguiente.addEventListener('click',siguiente,false);
   btnActual.addEventListener('click',IrAjornadaActual,false);
+  btnCompara.addEventListener('click',comparar,false);
+  btnPrimera.addEventListener('click',IrprimeraJornada,false);
+  btnUltimo.addEventListener('click',IrultimaJornada,false);
 
 
 }
@@ -109,6 +115,10 @@ async function mostrarPartidos(){
 
 }
 
+function IrprimeraJornada(){
+  jornada = 1;
+  mostrarPartidos();
+}
 
 function IrAjornadaActual(){
   jornada = jornadaActual;
@@ -129,6 +139,11 @@ function siguiente(){
   if(jornada > ultimaJornada){
     jornada = ultimaJornada;
   }
+  mostrarPartidos();
+
+}
+function IrultimaJornada(){
+  jornada = ultimaJornada;
   mostrarPartidos();
 
 }
@@ -164,9 +179,6 @@ function rellenarEquipos(){
 
 
 }
-
-
-
 
 
 
