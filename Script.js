@@ -40,6 +40,9 @@ for (var x = ANIO_ACTUAL; x >= PRIMER_ANIO; x--) {
   select.innerHTML = select.innerHTML + '<option value="' + x + '">' + x + '-' + anioSiguiente + '</option>';
 }
 
+
+
+
 async function buscarPartidos(){
 
 
@@ -84,6 +87,22 @@ async function mostrarPartidos(){
    celdaPartidos.innerHTML = "";
   jornadaActual = partidos[0].season.currentMatchday;
   ultimaJornada = partidos[partidos.length-1].matchday;
+  if(jornada ==1){
+    btnPrimera.hidden = true;
+    btnUltimo.hidden = false;
+  }
+  else if(jornada == 38){
+    
+    btnPrimera.hidden = false;
+    btnUltimo.hidden = true;
+  
+  }
+  else {
+    btnPrimera.hidden = false;
+    btnUltimo.hidden = false;
+  }
+
+
   for(var x = 0; x < partidos.length;x++){
      if(partidos[x].matchday === jornada){
     if(partidos[x].status === "FINISHED"){
