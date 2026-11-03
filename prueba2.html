@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Solo Futbol</title>
+  <script src="Script.js" defer></script>
+</head>
+<body>
+  <h1>Solo Futbol</h1>
+  <p>Elige una liga y un año para ver los partidos de esa temporada</p>
+
+  <select id="liga">
+    <option value="PD">La Liga EA Sports</option>
+    <option value="PL">Premier League</option>
+    <option value="FL1">Ligue 1</option>
+    <option value="BL1">Bundesliga</option>
+    <option value="SA">Serie A</option>
+  </select>
+
+  <select id="anio"></select>
+
+  <button id="buscar">Buscar</button>
+
+  <br><br>
+  <table>
+    <h1 id="Jornada"></h1>
+    <tr>
+
+      <td><p id="partidos"></p></td>
+
+    </tr> 
+
+
+  </table>
+  <button id="anterior">Anterior</button>
+  <button id="siguiente">Siguiente</button>
+  <button id="actual">Jornada actual</button>
+ 
+  <div id="comparador" style="display: none; margin-top: 30px; max-width: 500px;">
+    <h2>Comparar equipos</h2>
+    <select id="equipoA"></select>
+    --VS--
+    <select id="equipoB"></select>
+    <button onclick="comparar()">Comparar</button>
+
+    <div id="comparacion"></div>
+  </div>
+
+
+
+</body>
+</html>
