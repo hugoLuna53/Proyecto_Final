@@ -44,7 +44,11 @@ for (var x = ANIO_ACTUAL; x >= PRIMER_ANIO; x--) {
 
 
 async function buscarPartidos(){
-
+  btnActual.hidden = false;
+  btnAnterior.hidden = false;
+  btnPrimera.hidden = false;
+  btnUltimo.hidden = false;
+  btnSiguiente.hidden = false;
 
   var anio = Number(document.getElementById("anio").value);
   var liga = document.getElementById("liga").value;
@@ -111,7 +115,6 @@ async function mostrarPartidos(){
       
   } 
     else {
-
     var fecha = new Date(partidos[x].utcDate);
     var dia = fecha.getDate();          
     var mes = fecha.getMonth() + 1;     
