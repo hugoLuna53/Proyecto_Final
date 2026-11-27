@@ -122,7 +122,11 @@ async function mostrarPartidos(){
     var minutos = fecha.getMinutes();
     if (minutos < 10) {
       minutos = "0" + minutos;
-    }   
+    }  
+    
+    if(mes < 10){
+      mes = "0" + mes;
+    } 
 
     var fechaFormateada = dia + "/" + mes + " " + horas + ":" + minutos;
     jornadaHtml.innerHTML = "Jornada "+ jornada;

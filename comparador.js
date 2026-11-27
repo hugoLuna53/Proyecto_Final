@@ -42,7 +42,7 @@ function calcularEstadisticas(equipo) {
   return estadisticas;
 }
 
-// Dibuja una fila: el valor de A, el nombre de la estadística, el valor de B y una barra
+
 function filaComparacion(etiqueta, valorA, valorB) {
   var total = valorA + valorB;
   var porcentajeA = 50;
@@ -62,7 +62,7 @@ function filaComparacion(etiqueta, valorA, valorB) {
     + '</div>';
 }
 
-// Se ejecuta al pulsar el botón "Comparar"
+
 function comparar() {
   var equipoA = document.getElementById("equipoA").value;
   var equipoB = document.getElementById("equipoB").value;
@@ -84,7 +84,7 @@ function comparar() {
   texto = texto + filaComparacion("Goles a favor", a.golesFavor, b.golesFavor);
   texto = texto + filaComparacion("Goles en contra", a.golesContra, b.golesContra);
 
-  // Enfrentamientos directos: partidos donde juegan A y B entre ellos
+
   texto = texto + "<h3>Enfrentamientos directos</h3>";
   var hayDirectos = false;
 
