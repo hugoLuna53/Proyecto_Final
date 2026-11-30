@@ -30,6 +30,7 @@ function iniciar(){
   btnCompara.addEventListener('click',comparar,false);
   btnPrimera.addEventListener('click',IrprimeraJornada,false);
   btnUltimo.addEventListener('click',IrultimaJornada,false);
+  buscarPartidos();
 
 
 }

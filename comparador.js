@@ -56,8 +56,8 @@ function filaComparacion(etiqueta, valorA, valorB) {
     + '<b>' + valorA + '</b><span>' + etiqueta + '</span><b>' + valorB + '</b>'
     + '</div>'
     + '<div style="display: flex; height: 8px;">'
-    + '<div style="width: ' + porcentajeA + '%; background: #7F77DD;"></div>'
-    + '<div style="width: ' + porcentajeB + '%; background: #1D9E75;"></div>'
+    + '<div style="width: ' + porcentajeA + '%; background:  #0600b9;"></div>'
+    + '<div style="width: ' + porcentajeB + '%; background: #eaff02;"></div>'
     + '</div>'
     + '</div>';
 }
@@ -75,7 +75,7 @@ function comparar() {
   var a = calcularEstadisticas(equipoA);
   var b = calcularEstadisticas(equipoB);
 
-  var texto = '<b><h3><span style="color: #7F77DD;">' + equipoA +'</span> contra <span style="color: #1D9E75;">' + equipoB + '</span></b></h3>';
+  var texto = '<b><h3><span style="color: #0600b9;">' + equipoA +'</span> contra <span style="color:#eaff02;">' + equipoB + '</span></b></h3>';
 
   texto = texto + filaComparacion("Partidos jugados", a.jugados, b.jugados);
   texto = texto + filaComparacion("Victorias", a.victorias, b.victorias);
