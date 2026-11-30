@@ -75,7 +75,7 @@ function comparar() {
   var a = calcularEstadisticas(equipoA);
   var b = calcularEstadisticas(equipoB);
 
-  var texto = '<h3><span style="color: #7F77DD;">' + equipoA + '</span> contra <span style="color: #1D9E75;">' + equipoB + '</span></h3>';
+  var texto = '<b><h3><span style="color: #7F77DD;">' + equipoA +'</span> contra <span style="color: #1D9E75;">' + equipoB + '</span></b></h3>';
 
   texto = texto + filaComparacion("Partidos jugados", a.jugados, b.jugados);
   texto = texto + filaComparacion("Victorias", a.victorias, b.victorias);
@@ -84,8 +84,7 @@ function comparar() {
   texto = texto + filaComparacion("Goles a favor", a.golesFavor, b.golesFavor);
   texto = texto + filaComparacion("Goles en contra", a.golesContra, b.golesContra);
 
-
-  texto = texto + "<h3>Enfrentamientos directos</h3>";
+  texto = texto + "<h3><b>Enfrentamientos directos:</b></h3>";
   var hayDirectos = false;
 
   for (var i = 0; i < partidos.length; i++) {
@@ -112,10 +111,19 @@ function comparar() {
         if (minutos < 10) {
         minutos = "0" + minutos;
         }  
+        if(mes <10){
+          mes = "0"+mes;
+        }
+        if(dia<10){
+          dia = "0"+dia;
+        }
+        if(horas<10){
+          horas = "0" + horas;
+        }
         centro =  dia + "/" + mes + " " + horas + ":" + minutos;
       }
 
-      texto = texto + "<p>Jornada " + p.matchday + ": " + local + " <b>" + centro + "</b> " + visitante + "</p>";
+      texto = texto + "<p class='flex items-center gap-2 text-lg'>Jornada " + p.matchday + ": " + local +'<img src="' + p.homeTeam.crest + '" class="h-10 w-10 object-contain">' +" <b>" + centro + "</b> " +'<img src="' + p.awayTeam.crest + '" class="h-10 w-10 object-contain">'+ visitante + "</p>";
     }
   }
 
